@@ -759,12 +759,13 @@ h1 em{display:inline-block;font-size:.48em}
     text-align:center
 }
 
-#booking-dialog input[type="date"]{
-    color-scheme:light;
-    text-align:left;
-    direction:ltr
+#booking-dialog input[type="date"] {
+    color-scheme: light;
+    direction: ltr;
+    text-align: left;
+    unicode-bidi: isolate;
+    font-family: Arial, sans-serif;
 }
-
 /* CONTACT */
 
 .contact-section{
