@@ -760,10 +760,11 @@ h1 em{display:inline-block;font-size:.48em}
 }
 
 #booking-dialog input[type="date"] {
+    width: 100%;
+    cursor: pointer;
     color-scheme: light;
     direction: ltr;
     text-align: left;
-    unicode-bidi: isolate;
     font-family: Arial, sans-serif;
 }
 /* CONTACT */
