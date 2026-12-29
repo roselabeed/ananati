@@ -758,7 +758,6 @@ h1 em{display:inline-block;font-size:.48em}
     font-size:.75rem;
     text-align:center
 }
-
 #booking-dialog input[type="date"] {
     width: 100%;
     cursor: pointer;
@@ -766,11 +765,13 @@ h1 em{display:inline-block;font-size:.48em}
     direction: ltr;
     text-align: left;
     font-family: Arial, sans-serif;
-    position: relative;
+}
+
+#booking-dialog input[type="date"]:not(:valid)::-webkit-datetime-edit {
+    color: transparent;
 }
 
 #booking-dialog input[type="date"]::-webkit-calendar-picker-indicator {
-    display: block;
     opacity: 1;
     visibility: visible;
     cursor: pointer;
